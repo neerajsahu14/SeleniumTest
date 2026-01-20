@@ -1,0 +1,12 @@
+.idea
+.mvn
+.settings
+target
+.project
+.classpath
+bin
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
